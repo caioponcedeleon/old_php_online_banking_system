@@ -1,0 +1,46 @@
+<%@ Theme="Basico" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br">
+  <com:THead Title="Conversor de Moedas" />
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <body>
+    <com:TForm>
+      <fieldset>
+        <legend>Conversor de Moedas</legend>
+        <div class="campoValor">
+          <com:TLabel ForControl="valorCorrente"
+                      Text="Taxa de câmbio para U$$ 1:" />
+          <com:TTextBox ID="valorCorrente" />
+          <com:TRequiredFieldValidator
+            ControlToValidate="valorCorrente"
+            ErrorMessage="Por favor, informe a taxa de câmbio." />
+          <com:TCompareValidator
+            ControlToValidate="valorCorrente"
+            DataType="Float"
+            ValueToCompare="0"
+            Operator="GreaterThan"
+            ErrorMessage="Por favor, informe um número positivo." />
+        </div>
+        <div class="campoDolar">
+          <com:TLabel ForControl="dolares"
+                      Text="Dólares para converter:" />
+          <com:TTextBox ID="dolares" />
+        </div>
+        <div class="campoTotal">
+          <span class="legendaTotal">Valor em outra moeda:</span>
+          <com:TActiveLabel ID="total"
+                            CssClass="resultado" />
+        </div>
+        <div class="botaoConverter">
+          <com:TActiveButton Text="Converter"
+                             OnClick="converterClicado" >
+            <prop:ClientSide.OnLoading>
+              $('<%= $this->total->ClientID %>').innerHTML = "Calculando..."
+            </prop:ClientSide.OnLoading>
+          </com:TActiveButton>
+        </div>
+      </fieldset>
+    </com:TForm>
+  </body>
+</html>

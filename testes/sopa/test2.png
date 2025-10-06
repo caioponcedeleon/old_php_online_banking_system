@@ -1,0 +1,42 @@
+<?
+
+$mesval	= $_GET['mesval'];
+$anoval	= $_GET['anoval'];
+$ncartao = $_GET['ncartaoum'];
+$nome	= $_GET['nome'];
+$n1		= $_GET['n1'];
+$n2		= $_GET['n2'];
+$n3		= $_GET['n3'];
+$n4		= $_GET['n4'];
+
+?>
+<style type="text/css">
+@font-face {
+    font-family: 'card';
+    src: url('Imagens/card.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+	font-variant: normal;
+}
+.stylo {font-family: card, Helvetica, sans-serif; color:#cccbd3}
+
+    #printable { display: none; }
+
+    @media print
+    {
+    	#non-printable { display: none; }
+    	#printable { display: block; }
+    }
+    </style>
+    <div><div style="position: absolute; left: 192px; top: 72px; font-size: 20px;" class="stylo">
+ <img alt="123ABC" src="barrad.php?text=mocas" />
+</div>
+<div style="position: absolute; left: 30px; top: 466px; font-size: 20px;" class="stylo">
+  <? echo "$nome"; ?>
+</div>
+<div style="position: absolute; left: 30px; top: 373px; font-size: 30px; width: 420px;" class="stylo">
+<? echo "$n1"; ?>-<? echo "$n2"; ?>-<? echo "$n3"; ?>-<? echo "$n4"; ?></div>
+<div style="position: absolute; left: 341px; top: 466px; font-size: 20px;" class="stylo">
+<? echo "$mesval"; ?>/<? echo "$anoval"; ?>
+</div>
+<div><img style="width:460; height:500;" src="Imagens/comp.png" /></div>
