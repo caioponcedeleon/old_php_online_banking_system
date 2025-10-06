@@ -45,6 +45,12 @@ Administrators could:
 - Send and receive **internal messages** from the admin inbox.  
 - View all client data and activities through a unified dashboard.
 
+### 💳 Paying area
+The system also brings a simple paying system
+- Bussiness owners in the territory enter their products codes and amount to be bought.
+- Customers confirm with their card number and PIN code.
+- The system checks the funds in the account and processes the payment, saving it to the customer's bank statement.
+
 ---
 
 ## 🧠 Technical Details
@@ -72,15 +78,15 @@ Administrators could:
 
 | Client Dashboard | Admin Dashboard |
 |------------------|-----------------|
-| ![Home page](Screenshots/homepage.jpeg)<br><sub>On the homepage, clients can log in to their dashboard by entering their card number and PIN code in the top-right corner. New users can also learn about the bank and the territory of Cannes Mignoniis, as well as check the current exchange rate between Brazilian reais (BRL) and Flupus (FPS), the fictional currency.</sub> | ![Client Dashboard](Screenshots/dashboard.jpeg)<br><sub>The client panel allows users to check their current balance, view profile information, learn about their account type (Normal or Plus), review their rewards (<i>conquistas</i>), and access their internal inbox. Admins have additional options for managing users, rewards, and system settings.</sub> |
+| ![Home page](Screenshots/homepage.jpg)<br><sub>On the homepage, clients can log in to their dashboard by entering their card number and PIN code in the top-right corner. New users can also learn about the bank and the territory of Cannes Mignoniis, as well as check the current exchange rate between Brazilian reais (BRL) and Flupus (FPS), the fictional currency.</sub> | ![Client Dashboard](Screenshots/dashboard.jpg)<br><sub>The client panel allows users to check their current balance, view profile information, learn about their account type (Normal or Plus), review their rewards (<i>conquistas</i>), and access their internal inbox. Admins have additional options for managing users, rewards, and system settings.</sub> |
 
 | Bank Statement | Reward System | Internal Mailbox |
 |----------------|----------------|------------------|
-| ![Bank Statement](Screenshots/bank_statement.jpeg)<br><sub>Displays a detailed history of all transactions — funds earned, transferred, or spent.</sub> | ![Reward System](Screenshots/reward_system.jpeg)<br><sub>Users can redeem codes to earn currency or achievements. In this screenshot, the admin interface is shown for generating new voucher codes. Each reward also grants a badge displayed on the user’s profile once earned.</sub> | ![Mailbox](Screenshots/mail_box.jpeg)<br><sub>The internal messaging system between clients and bank management, allowing users to send new messages, read received emails, or delete old ones.</sub> |
+| ![Bank Statement](Screenshots/bank_statement.jpg)<br><sub>Displays a detailed history of all transactions — funds earned, transferred, or spent.</sub> | ![Reward System](Screenshots/reward_system.jpg)<br><sub>Users can redeem codes to earn currency or achievements. In this screenshot, the admin interface is shown for generating new voucher codes. Each reward also grants a badge displayed on the user’s profile once earned.</sub> | ![Mailbox](Screenshots/mail_box.jpg)<br><sub>The internal messaging system between clients and bank management, allowing users to send new messages, read received emails, or delete old ones.</sub> |
 
 | Transfer Funds | Payment System |
 |----------------|----------------|
-| ![Transferring funds](Screenshots/transfer.jpeg)<br><sub>Clients can transfer funds to another account by entering the recipient’s card number, the desired amount, and confirming the operation with their PIN code.</sub> | ![Payment system](Screenshots/buy_page.jpeg)<br><sub>The banking system also includes a payment feature for “businesses” within the territory. Business owners can enter the product code, amount, and customer card number, while the client confirms the transaction with their PIN code. The system validates available funds before completing the purchase.</sub> |
+| ![Transferring funds](Screenshots/transfer.jpg)<br><sub>Clients can transfer funds to another account by entering the recipient’s card number, the desired amount, and confirming the operation with their PIN code.</sub> | ![Payment system](Screenshots/buy_page.jpg)<br><sub>The banking system also includes a payment feature for “businesses” within the territory. Business owners can enter the product code, amount, and customer card number, while the client confirms the transaction with their PIN code. The system validates available funds before completing the purchase.</sub> |
 
 ---
 
@@ -91,6 +97,11 @@ A live version of the project is available for testing:
 
 - You can access the admin account with the card number "8684743776348197" and PIN code "1498".
 - Or try a normal user account with the card number "8231644787948478" and PIN code "1841".
+
+You can also try to buy things accessing the [paying system page](https://oldprojects.camk.net/banki_2013/comprar.php)
+
+- Try buying a "small popcorn" (Code pip001) for just F$ 50.00.
+- or a "chocolate" (code cho002) for some F$ 150.00.
 
 ---
 
