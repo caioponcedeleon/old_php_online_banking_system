@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Värd: 127.0.0.1
--- Tid vid skapande: 06 okt 2025 kl 19:19
+-- Tid vid skapande: 06 okt 2025 kl 20:10
 -- Serverversion: 10.4.32-MariaDB
 -- PHP-version: 8.2.12
 
@@ -71,6 +71,27 @@ INSERT INTO `mensagens` (`id_mensagem`, `remetente`, `destinatario`, `titulo`, `
 -- --------------------------------------------------------
 
 --
+-- Tabellstruktur `produtos`
+--
+
+CREATE TABLE `produtos` (
+  `id` int(11) NOT NULL,
+  `codigo` varchar(20) NOT NULL,
+  `preco` int(20) NOT NULL,
+  `produto` varchar(200) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumpning av Data i tabell `produtos`
+--
+
+INSERT INTO `produtos` (`id`, `codigo`, `preco`, `produto`) VALUES
+(1, 'pip001', 50, 'Pipoca pequena'),
+(2, 'cho002', 150, 'Chocolate');
+
+-- --------------------------------------------------------
+
+--
 -- Tabellstruktur `registros`
 --
 
@@ -100,7 +121,8 @@ INSERT INTO `registros` (`id`, `ncartao`, `mensagem`, `produto`, `custo`, `saldo
 (8, '8684743776348197', 'Nova conquista - Visita assídua - Nív', '', 150, 1750, 1600, '06/10/2025 15:46:29'),
 (9, '8684743776348197', 'A administra&ccedil;&atilde;o lhe creditou F$  10 - &quot;Adicionei&quot;', '', 10, 1750, 1760, '06/10/2025 15:47:00'),
 (10, '8684743776348197', 'Transfer&ecirc;ncia de F$ 760 para cart&atilde;o n&deg; 9264214464334812', '', 760, 1000, 1760, '06/10/2025 16:31:09'),
-(11, '9264214464334812', 'Transefer&ecirc;ncia de F$ 760 recebida de cart&atilde; n&deg; 8684743776348197', '', 760, 860, 100, '06/10/2025 16:31:09');
+(11, '9264214464334812', 'Transefer&ecirc;ncia de F$ 760 recebida de cart&atilde; n&deg; 8684743776348197', '', 760, 860, 100, '06/10/2025 16:31:09'),
+(12, '8684743776348197', '2 Pipoca pequena - Na Bomboni&egrave;re Kinohaus', 'Pipoca pequena', 50, 200, 300, '06/10/2025 20:06:31');
 
 -- --------------------------------------------------------
 
@@ -133,7 +155,7 @@ CREATE TABLE `usuarios` (
 --
 
 INSERT INTO `usuarios` (`id`, `ncartao`, `senha`, `enter`, `nome`, `intermail`, `n1`, `n2`, `n3`, `n4`, `tipo`, `credito`, `endereco`, `estado`, `pais`, `idade`, `adm`) VALUES
-(3, '8684743776348197', '1498', 1, 'Test User', 'test_user@bcm.ck', 8684, 7437, 7634, 8197, 'Plus', 1000, 'Nowehere Street, 25', ' ', 'Inglaterra', '06/10/2025', 1),
+(3, '8684743776348197', '1498', 1, 'Test User', 'test_user@bcm.ck', 8684, 7437, 7634, 8197, 'Plus', 200, 'Nowehere Street, 25', ' ', 'Inglaterra', '06/10/2025', 1),
 (4, '8231644787948478', '1841', 0, '', '', 8231, 6447, 8794, 8478, '0', 100, '', '', '', '', 0);
 
 -- --------------------------------------------------------
@@ -179,6 +201,12 @@ ALTER TABLE `mensagens`
   ADD PRIMARY KEY (`id_mensagem`);
 
 --
+-- Index för tabell `produtos`
+--
+ALTER TABLE `produtos`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Index för tabell `registros`
 --
 ALTER TABLE `registros`
@@ -213,10 +241,16 @@ ALTER TABLE `mensagens`
   MODIFY `id_mensagem` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
+-- AUTO_INCREMENT för tabell `produtos`
+--
+ALTER TABLE `produtos`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+--
 -- AUTO_INCREMENT för tabell `registros`
 --
 ALTER TABLE `registros`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
 -- AUTO_INCREMENT för tabell `usuarios`
