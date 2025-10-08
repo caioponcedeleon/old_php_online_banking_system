@@ -114,5 +114,9 @@ It may have started as a joke between me, my dog, and the visitors of my flat at
 
 ## 🧾 License & Credits
 
+To see more live-previews of old projects, click here:
+
+<a href="https://oldprojects.camk.net/" target="_blank"><img src="https://oldprojects.camk.net/visitas.php?img=en&ind=Gh_bank" alt="See Portfolio Button" style="cursor: pointer;" width="200" /></a>
+
 This is an **archival educational project** (2013).  
 All rights reserved © 2013-2025 — Created by **Caio Ponce de Leon**.
